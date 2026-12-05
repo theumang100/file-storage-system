@@ -1,0 +1,11 @@
+build/
+reports/
+*.o
+*.a
+*.img
+*.fss
+gmon.out
+example.img
+*.gcda
+*.gcno
+.cache/
